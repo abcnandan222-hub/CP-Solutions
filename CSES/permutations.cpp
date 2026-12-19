@@ -17,7 +17,7 @@ int main()
             }
         }
         else if(n==4){
-            cout<<"2 4 1 3"
+            cout<<"2 4 1 3";
         }
         else{
             for(int i=1;i<=n/2;i++){
